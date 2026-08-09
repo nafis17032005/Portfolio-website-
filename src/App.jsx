@@ -7,7 +7,7 @@ import { BrowserRouter , Routes , Route } from 'react-router-dom'
 import Homepage from './pages/Homepage'
 import Projects from './pages/Projects'
 import Layout from './layout/Layout'
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   const [count, setCount] = useState(0)
@@ -20,6 +20,7 @@ function App() {
           <Route path="projects" element={<Projects />} />
         </Route>
       </Routes>
+      <Analytics />
     </>
   )
 }
